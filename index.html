@@ -1,104 +1,72 @@
 <!doctype html>
 <html lang="en">
-
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description"
-    content="Owen Visser, postdoctoral biostatistician at the University of Florida. Research, software, tutorials, and photography.">
+  <meta name="description" content="Owen Visser, postdoctoral biostatistician at the University of Florida. Research, software, tutorials, and photography.">
   <meta name="author" content="Owen Visser">
   <title>Home | Owen Visser</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/site.css">
 </head>
-
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <div class="site-background" aria-hidden="true"></div>
-  <div class="site-shell">
-    <header class="site-header">
-      <div class="nav-inner">
-        <a class="wordmark" href="index.html">
-          <span class="wordmark-name">Owen Visser</span>
-          <span class="wordmark-subtitle">Postdoctoral Associate · University of Florida, USA</span>
-        </a>
-        <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-controls="site-nav"
-          aria-expanded="false"><span></span><span></span><span></span></button>
-        <nav class="site-nav" id="site-nav" aria-label="Main navigation">
-          <a href="index.html" aria-current="page">Home</a>
-          <a href="academic.html">Academic</a>
-          <a href="professional_history.html">Professional</a>
-          <a href="software.html">Software & Tutorials</a>
-          <!-- <a href="travel.html">Travel & Photos</a> --> <!-- Dropping this page until it's flushed out. -->
-        </nav>
-      </div>
-    </header>
-    <main id="main">
-
-      <section class="section section-about" id="about" aria-labelledby="about-title">
-        <div class="about-grid">
-          <div class="about-aside">
-            <h2 id="about-title">About Me...</h2>
-            <img class="portrait" src="img/portrait.jpg" alt="Portrait of Owen Visser" width="230" height="367">
-          </div>
-          <div class="about-copy">
-            <p class="justified-text">I'm a Postdoctoral Associate in the Department of Biostatistics at the
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="nav-inner">
+    <a class="wordmark" href="index.html">
+      <strong>Owen Visser</strong>
+      <span>Postdoctoral Associate · University of Florida, USA</span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="academic.html">Academic</a>
+      <a href="professional_history.html">Professional</a>
+      <a href="software.html">Software &amp; Tutorials</a>
+      <a href="blog.html">Blog</a>
+    </nav>
+  </div>
+</header>
+<div class="page-layout">
+  <aside class="contents">
+    <img alt="Portrait of Owen Visser" class="portrait" height="367" src="img/portrait.jpg" width="230"/>
+  </aside>
+  <main id="main" class="reading-area" tabindex="-1">
+    <section id="about" class="page-section" aria-labelledby="about-title">
+      <h1 id="about-title">About Me</h1>
+<p class="justified-text">I'm a Postdoctoral Associate in the Department of Biostatistics at the
               University of Florida, where I work with Dr. Arkaprava Roy to develop <strong>statistical
                 methods</strong> and <strong>machine-learning</strong> approaches for complex biomedical data. I also
               work part-time with Dr. Seth Munholland, Lead Technologist at the International Society for Computational
               Biology (ISCB), on web
               development and descriptive <strong>statistical illustration.</strong></p>
-            <p class="justified-text">I've always been curious about the foundations of mathematics and technology,
+<p class="justified-text">I've always been curious about the foundations of mathematics and technology,
               particularly understanding how things work and how they could be improved. This curiosity initially drew
               me toward <strong>programming</strong>, where I enjoyed developing tools for online gaming communities
               that simplified repetitive tasks and helped others. These early experiences shaped my interests in
               <strong>statistical
                 methodology, software development, and collaborative problem-solving</strong>, while also teaching me
               the importance of mentorship and <strong>communicating complex ideas</strong> clearly.</p>
-            <p class="justified-text">Today, I bring that same curiosity and collaborative mindset to my research and
+<p class="justified-text">Today, I bring that same curiosity and collaborative mindset to my research and
               professional work. Whether developing statistical methodology, writing software, or working with others,
               I'm motivated by the opportunity to <strong>alleviate challenges and contribute to the broader research
                 community</strong>.</p>
-            <p><strong>Want to know more?</strong><br /> Feel free to download my CV or see my online profiles, or just
+<p><strong>Want to know more?</strong><br/> Feel free to download my CV or see my online profiles, or just
               explore the website!</p>
-            <div class="profile-grid">
-              <a class="profile-button" href="files/Owen_Visser_CV.pdf" download><span>CV</span><span
-                  aria-hidden="true">↓</span></a>
-              <a class="profile-button" href="https://github.com/owenvisser" target="_blank"
-                rel="noopener noreferrer"><span>GitHub</span><span aria-hidden="true">↗</span></a>
-              <a class="profile-button" href="https://linkedin.com/in/owenvisser" target="_blank"
-                rel="noopener noreferrer"><span>LinkedIn</span><span aria-hidden="true">↗</span></a>
-              <a class="profile-button" href="https://scholar.google.com/citations?user=A6KVwVAAAAAJ&amp;hl=en"
-                target="_blank" rel="noopener noreferrer"><span>Google Scholar</span><span
-                  aria-hidden="true">↗</span></a>
-              <a class="profile-button" href="https://orcid.org/0009-0001-4877-0560" target="_blank"
-                rel="noopener noreferrer"><span>ORCID</span><span aria-hidden="true">↗</span></a>
-            </div>
-          </div>
-        </div>
-      </section>
-    </main>
-    <footer class="site-footer">
-      <span>2026</span><a href="mailto:owviss@gmail.com">owviss@gmail.com</a>
-    </footer>
-  </div>
-  <script>
-    const menuButton = document.querySelector('.menu-toggle');
-    const navigation = document.querySelector('.site-nav');
-    menuButton.addEventListener('click', () => {
-      const isOpen = menuButton.getAttribute('aria-expanded') === 'true';
-      menuButton.setAttribute('aria-expanded', String(!isOpen));
-      navigation.classList.toggle('open', !isOpen);
-    });
-    navigation.addEventListener('click', event => {
-      if (event.target.closest('a')) {
-        navigation.classList.remove('open');
-        menuButton.setAttribute('aria-expanded', 'false');
-      }
-    });
-  </script>
+    </section>
+    <section id="profiles" class="page-section" aria-labelledby="heading-profiles">
+      <h2 id="heading-profiles">CV &amp; Profiles</h2>
+<div class="profile-grid">
+<a class="profile-button" download="" href="files/Owen_Visser_CV.pdf"><span>CV</span><span aria-hidden="true">↓</span></a>
+<a class="profile-button" href="https://github.com/owenvisser" rel="noopener noreferrer" target="_blank"><span>GitHub</span><span aria-hidden="true">↗</span></a>
+<a class="profile-button" href="https://linkedin.com/in/owenvisser" rel="noopener noreferrer" target="_blank"><span>LinkedIn</span><span aria-hidden="true">↗</span></a>
+<a class="profile-button" href="https://scholar.google.com/citations?user=A6KVwVAAAAAJ&amp;hl=en" rel="noopener noreferrer" target="_blank"><span>Google Scholar</span><span aria-hidden="true">↗</span></a>
+<a class="profile-button" href="https://orcid.org/0009-0001-4877-0560" rel="noopener noreferrer" target="_blank"><span>ORCID</span><span aria-hidden="true">↗</span></a>
+</div>
+    </section>
+  </main>
+</div>
+<footer class="site-footer">
+  <span>2026</span><a href="mailto:owviss@gmail.com">owviss@gmail.com</a>
+</footer>
+<script src="js/site.js"></script>
 </body>
-
 </html>
