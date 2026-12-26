@@ -1,10 +1,20 @@
-<h1>On Statistical Learning</h1>
-<p class="date">December 20, 2026</p>
-<p>Statistical learning provides a framework for understanding relationships between observed data and underlying processes.</p>
-<p>One particularly interesting question concerns the relationship between <strong>model complexity</strong> and generalization.</p>
-<h2>Some initial thoughts</h2>
-<p>Consider a collection of observations. A model that fits these observations well does not necessarily predict new observations well.</p>
-<p><em>Predictive performance and goodness of fit are distinct quantities.</em></p>
-<blockquote>The objective is to understand how a model behaves beyond the observed sample.</blockquote>
-<h2>Further questions</h2>
-<p>Future posts will explore regularization, uncertainty, and model evaluation.</p>
+<h1>Clusters in data</h1>
+<p class="date">December 26, 2026</p>
+<h2>What is a cluster?</h2>
+<p>In statistics, machine learning, and other disciplines, we often refer to groups of data as "clusters". You may
+    imagine this is a group of dots on a scatter plot, or some general set of data that are similar,
+    but what really is a cluster?
+</p>
+<p>If you will, imagine a group of people standing around. If we allow the individuals to mingle, do activities, or in a
+    more rigorous way provide some metric by which those people can interact, we try to view similarities of the groups
+    that emerge. This is a typical method of cluster discovery, and it tells us something rather important about
+    clusters, that to define a cluster some metric of measurement is required.
+
+    I find it easiest to think of a cluster as a data set that shares a distribution, and the process of finding
+    clusters
+    (how many or how large) is the same as asking how many different distributions make up the data. For example, if you
+    plotted a histogram that resembled a normal distribution, you could say that the data is 'clustered', in this case
+    the center of said cluster would be the mean. If you had two normal distributions stacked upon one another with
+    enough mean difference such that a t-test could differentiate between the two (which is actually a method of
+    clustering) we may say we have two clusters.
+</p>
